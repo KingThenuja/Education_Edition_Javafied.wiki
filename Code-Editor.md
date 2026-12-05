@@ -5,10 +5,10 @@
 >
 # Start Here
 
-## └── Code Builder
+## └─ Code Builder
 The Code Builder tells your agent what to do using blocks or code. Shift + right-click the Agent to open it.
 
-### ├── The Editor Buttons
+### ├─ The Editor Buttons
 - Run: Send the program to the Agent and start it.<br>
   Stop: Ends everything the Agent is doing.
 - Save: Keeps the program with the Agent and in the projects folder found in ```[minecraft instance] -> agent -> projects -> [project name] -> [project file name]```
@@ -18,7 +18,7 @@ The Code Builder tells your agent what to do using blocks or code. Shift + right
 - Language: Pick between these 9 languages: Blocks, Python, JavaScript, Lua, Java, C#, C++, C, and Rust.
 - Docs: Open a built-in docs/wiki just like this one for every supported language.
 
-### └── Your first program
+### └─ Your first program
 You are writing in Blocks. This builds a square with stone on every side.<br>
 <img width="340" height="186" alt="image" src="https://github.com/user-attachments/assets/1df31b3d-946d-4dcb-b7e5-c99173cf7cb2" />
 
