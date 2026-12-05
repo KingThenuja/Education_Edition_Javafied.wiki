@@ -1,7 +1,7 @@
 > [!NOTE]
 > **Mod version while writing page:** v1.0<br>
 > **Last updated:** 12-04-2026<br>
-> **Issues note:** IF YOU FIND ANY ISSUES OR PROBLEMS, REPORT THEM IMMEDIATELY IN <a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues">THE ISSUES TAB</a>
+> **Issues note:** IF YOU FIND ANY ISSUES, PROBLEMS OR ERRORS, REPORT THEM IMMEDIATELY IN <a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues">THE ISSUES TAB</a>
 >
 # Start Here
 
@@ -155,7 +155,7 @@ fn main() {
 ## Mistakes
 A block with a mistake gets a red frame, and the status bar says what is wrong.
 
-# Code editor");
+# Code editor
 - Suggestions pop up as you type. Up and Down choose, Tab or Enter accepts, Esc closes. Ctrl + Space opens them by hand.
 - The grey text after the cursor shows what accepting would add. The row above the popup predicts a whole call.
 - Tab indents the selected lines. New lines keep the indent of the line above (settings: Auto-indent, Tab size).
@@ -165,5 +165,584 @@ A block with a mistake gets a red frame, and the status bar says what is wrong.
 - Problems lists mistakes, Output shows what the Agent says, Notes explains the call under the cursor.
         
 # Cheat sheet
-        
+
+## Blocks
+Blocks are written as one command per line when you export them. Drag the blocks instead, or type:
+```
+move forward 3
+place stone
+turn right
+repeat 4
+  move forward 2
+  turn right
+end
+on chat go
+  move forward 3
+end
+```
+
+## Python
+<br>
+
+**Move, place and turn**
+
+```py
+agent.move(FORWARD, 3)
+agent.place("stone")
+agent.turn(RIGHT)
+```
+**Repeat**
+
+```py
+for i in range(4):
+   agent.move(FORWARD, 2)
+   agent.turn(RIGHT)
+```
+**A variable**
+
+```py
+n = 3
+agent.move(UP, n)
+```
+**If and else**
+
+```py
+n = 3
+if n > 2:
+    agent.move(UP)
+else:
+    agent.move(DOWN)
+```
+**While**
+
+```py
+n = 3
+while n > 0:
+    agent.move(UP)
+    n -= 1
+```
+**A list**
+
+```py
+heights = [2, 4]
+for in heights:
+   agent.move(UP, h)
+```
+**Your own function**
+
+```py
+def side(n):
+   agent.move(FORWARD, n)
+   agent.turn(RIGHT)
+
+side(3)
+side(9)
+```
+**Do something when you type in chat**
+
+```py
+def on_chat():
+   agent.move(FORWARD, 3)
+
+player.on_chat("go", on_chat_1)
+```
+
+## JavaScript
+<br>
+
+**Move, place and turn**
+
+```js
+agent.move(FORWARD, 3);
+agent.place("stone");
+agent.turn(RIGHT);
+```
+**Repeat**
+
+```js
+for (let i = 0; i < 4; i++) {
+   agent.move(FORWARD, 2);
+   agent.turn(RIGHT);
+}
+```
+**A variable**
+
+```js
+let n = 3
+agent.move(UP, n);
+```
+**If and else**
+
+```js
+let n = 3
+if (n > 2) {
+    agent.move(UP);
+} else {
+    agent.move(DOWN);
+}
+```
+**While**
+
+```js
+let n = 3
+while (n > 0) {
+    agent.move(UP);
+    n--;
+}
+```
+**A list**
+
+```js
+let heights = [2, 4]
+for (let h of heights) {
+   agent.move(UP, h);
+}
+```
+**Your own function**
+
+```js
+function side(n) {
+   agent.move(FORWARD, n);
+   agent.turn(RIGHT);
+}
+
+side(3);
+side(9);
+```
+**Do something when you type in chat**
+
+```js
+player.onChat("go", function () {
+   agent.move(FORWARD, 3);
+})
+```
+
+## Lua
+<br>
+
+**Move, place and turn**
+
+```lua
+agent.move(FORWARD, 3)
+agent.place("stone")
+agent.turn(RIGHT)
+```
+**Repeat**
+
+```lua
+for i =1, 4 do
+   agent.move(FORWARD, 2)
+   agent.turn(RIGHT)
+end
+```
+**A variable**
+
+```lua
+local n = 3
+agent.move(UP, n)
+```
+**If and else**
+
+```lua
+local n = 3
+if n > 2 then
+    agent.move(UP)
+else
+    agent.move(DOWN)
+end
+```
+**While**
+
+```lua
+local n = 3
+while n > 0 do
+    agent.move(UP)
+    n -= 1
+end
+```
+**A list**
+
+```lua
+local heights = [2, 4]
+for _. h in ipairs(heights) do
+   agent.move(UP, h)
+end
+```
+**Your own function**
+
+```lua
+function side(n)
+   agent.move(FORWARD, n)
+   agent.turn(RIGHT)
+end
+
+side(3)
+side(9)
+```
+**Do something when you type in chat**
+
+```lua
+player.on_chat("go", function() 
+  agent.move(FORWARD, 3) end)
+```
+## Java
+<br>
+Put the lines inside main(). Functions go outside it.
+<br>
+**Move, place and turn**
+
+```java
+agent.move(FORWARD, 3);
+agent.place("stone");
+agent.turn(RIGHT);
+```
+**Repeat**
+
+```java
+for (int i = 0; i < 4; i++) {
+   agent.move(FORWARD, 2);
+   agent.turn(RIGHT);
+}
+```
+**A variable**
+
+```java
+int n = 3
+agent.move(UP, n);
+```
+**If and else**
+
+```java
+int n = 3
+if (n > 2) {
+    agent.move(UP);
+} else {
+    agent.move(DOWN);
+}
+```
+**While**
+
+```java
+int n = 3
+while (n > 0) {
+    agent.move(UP);
+    n--;
+}
+```
+**A list**
+
+```java
+let[] heights = [2, 4]
+for (let h of heights) {
+   agent.move(UP, h);
+}
+```
+**Your own function**
+
+```java
+static void side(int n) {
+   agent.move(FORWARD, n);
+   agent.turn(RIGHT);
+}
+
+side(3);
+side(9);
+```
+**Do something when you type in chat**
+
+```java
+player.onChat("go", () -> {
+   agent.move(FORWARD, 3);
+})
+```
+
+## C#
+<br>
+Put the lines inside main(). Functions go outside it.
+<br>
+
+**Move, place and turn**
+
+```cs
+agent.Move(Forward, 3);
+agent.Place("stone");
+agent.Turn(Right);
+```
+**Repeat**
+
+```cs
+for (int i = 0; i < 4; i++) {
+    agent.Move(Forward, 2);
+    agent.Turn(Right);
+}
+```
+**A variable**
+
+```csharp
+int n = 3;
+agent.Move(Up, n);
+```
+**If and else**
+
+```cs
+int n = 3;
+if (n > 2) {
+    agent.Move(Up);
+} else {
+    agent.Move(Down);
+}
+```
+**While**
+
+```cs
+int n = 3;
+while (n > 0) {
+    agent.Move(Up);
+    n--;
+}
+```
+**A list**
+
+```cs
+var heights = new List<int> { 2, 4 };
+foreach (int h in heights) {
+    agent.Move(Up, h);
+}
+```
+**Your own function**
+
+```cs
+static void Side(int n) {
+    agent.Move(Forward, n);
+    agent.Turn(Right);
+}
+
+Side(3);
+Side(9);
+```
+**Do something when you type in chat**
+
+```cs
+player.OnChat("go", () => {
+    agent.Move(Forward, 3);
+});
+```
+
+## C++
+<br>
+
+Put the lines inside main(). Functions go outside it.
+<br>
+**Move, place and turn**
+
+```cpp
+agent.move(FORWARD, 3);
+agent.place("stone");
+agent.turn(RIGHT);
+```
+**Repeat**
+
+```cpp
+for (int i = 0; i < 4; i++) {
+    agent.move(FORWARD, 2);
+    agent.turn(RIGHT);
+}
+```
+**A variable**
+
+```cpp
+int n = 3;
+agent.move(UP, n);
+```
+**If and else**
+
+```cpp
+int n = 3;
+if (n > 2) {
+    agent.move(UP);
+} else {
+    agent.move(DOWN);
+}
+```
+**While**
+
+```cpp
+int n = 3;
+while (n > 0) {
+    agent.move(UP);
+    n--;
+}
+```
+**A list**
+
+```cpp
+std::vector<int> heights = {2, 4};
+for (int h : heights) {
+    agent.move(UP, h);
+}
+```
+**Your own function**
+
+```cpp
+void side(int n) {
+    agent.move(FORWARD, n);
+    agent.turn(RIGHT);
+}
+
+side(3);
+side(9);
+```
+**Do something when you type in chat**
+
+```cpp
+player.onChat("go", []() {
+    agent.move(FORWARD, 3);
+});
+```
+
+## C
+<br>
+
+Put the lines inside main(). Functions go outside it.
+<br>
+**Move, place and turn**
+
+```c
+agent_move(FORWARD, 3);
+agent_place("stone");
+agent_turn(RIGHT);
+```
+**Repeat**
+
+```c
+for (int i = 0; i < 4; i++) {
+    agent_move(FORWARD, 2);
+    agent_turn(RIGHT);
+}
+```
+**A variable**
+
+```c
+int n = 3;
+agent_move(UP, n);
+```
+**If and else**
+
+```c
+int n = 3;
+if (n > 2) {
+    agent_move(UP, 1);
+} else {
+    agent_move(DOWN, 1);
+}
+```
+**While**
+
+```c
+int n = 3;
+while (n > 0) {
+    agent_move(UP, 1);
+    n--;
+}
+```
+**A list**
+
+```c
+int heights[] = {2, 4};
+for (int i = 0; i < 2; i++) {
+    agent_move(UP, heights[i]);
+}
+```
+**Your own function**
+
+```c
+void side(int n) {
+    agent_move(FORWARD, n);
+    agent_turn(RIGHT);
+}
+
+side(3);
+side(9);
+```
+**Do something when you type in chat**
+
+```c
+void on_chat_1(void) {
+    agent_move(FORWARD, 3);
+}
+
+player_on_chat("go", on_chat_1);
+```
+
+## Rust
+<br>
+
+Put the lines inside main(). Functions go outside it.
+<br>
+**Move, place and turn**
+
+```rust
+agent.move_(Forward, 3);
+agent.place("stone");
+agent.turn(Right);
+```
+**Repeat**
+
+```rust
+for _i in 0..4 {
+    agent.move_(Forward, 2);
+    agent.turn(Right);
+}
+```
+**A variable**
+
+```rust
+let n = 3;
+agent.move_(Up, n);
+```
+**If and else**
+
+```rust
+let mut n = 3;
+if n > 2 {
+    agent.move_(Up, 1);
+} else {
+    agent.move_(Down, 1);
+}
+```
+**While**
+
+```rust
+let mut n = 3;
+while n > 0 {
+    agent.move_(Up, 1);
+    n -= 1;
+}
+```
+**A list**
+
+```rust
+let heights = vec![2, 4];
+for h in &heights {
+    agent.move_(Up, h);
+}
+```
+**Your own function**
+
+```rust
+fn side(n: i32) {
+    agent.move_(Forward, n);
+    agent.turn(Right);
+}
+
+side(3);
+side(9);
+```
+**Do something when you type in chat**
+
+```rust
+player.on_chat("go", || {
+    agent.move_(Forward, 3);
+});
+```
         
