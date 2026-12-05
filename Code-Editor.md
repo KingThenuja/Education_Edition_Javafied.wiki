@@ -136,23 +136,23 @@ fn main() {
 - Division of whole numbers cuts off the rest in Java, C#, C++, C, Rust and Lua (7 / 2 is 3).
 
 # Blocks editor   
-## Building  
+├─ ## Building  
 - Click a category on the left, then drag a block out of the list onto the workspace.
 - Drop a block under another one to snap it on, or into the mouth of a repeat, forever, or event block.
 - Dragging a block takes every block below it with it. Drop it back on the list to throw it away.
 - Click a value to type it, or click a choice to pick from a list. The + on a block shows its extra values.
 - Drag the empty workspace (or use the mouse wheel) to move around.
 
-## Right-click menu
+├─ ## Right-click menu
 - On a block: Duplicate, Duplicate with blocks below, Copy, Cut, Add comment above, Collapse or Expand, Show or Hide extra values, What does this do?, Run from here, Delete, Delete this and below.
 - On the workspace: Paste, Undo, Redo, Clean up blocks, Collapse all, Expand all, Reset view, Delete all blocks.
 - Run from here sends only that block and the blocks below it to the Agent, and keeps your program as it was.
 
-## Keys
+├─ ## Keys
 - Ctrl + Z undoes, Ctrl + Y (or Ctrl + Shift + Z) redoes.
 - Esc closes a menu, then the editor.
 
-## Mistakes
+└─ ## Mistakes
 A block with a mistake gets a red frame, and the status bar says what is wrong.
 
 # Code editor
@@ -162,7 +162,7 @@ A block with a mistake gets a red frame, and the status bar says what is wrong.
 - Select with Shift + arrows or the mouse. Ctrl + A selects all; Ctrl + C, Ctrl + X, and Ctrl + V copy, cut, and paste.
 - Long lines scroll sideways with the slider under the code.");
 - Mistakes are underlined in red and listed under Problems as you type (turn this off in the settings).
-- Problems lists mistakes, Output shows what the Agent says, Notes explains the call under the cursor.
+- Problems lists mistakes; Output shows what the Agent says; Notes explains the call under the cursor.
         
 # Cheat sheet
 
