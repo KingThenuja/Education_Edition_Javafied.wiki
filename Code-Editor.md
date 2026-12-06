@@ -328,7 +328,6 @@ Found in Mod Menu, in the mod's config screen, under **Code Builder**.
 | New programs start in | Blocks | The language an Agent's first program opens in. |
 | Start with an example | on | A new, empty program starts with a small example. |
 | Keep open after Run | on | Stay in the editor when you press Run. |
-| Wiki link | empty | The address the Docs screen's Wiki button opens. |
 | Suggestions popup | on | Shows what you could type as you type. |
 | Suggestion rows | 8 (3 to 10) | How many suggestions the popup lists. |
 | Grey preview | on | Shows what accepting the suggestion would add. |
