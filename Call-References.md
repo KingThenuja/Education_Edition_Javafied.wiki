@@ -1,14 +1,11 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><blockquote>
-<p>[!NOTE]<br>
-<strong>Mod version while writing page:</strong> v1.0&lt;br&gt;<br>
-<strong>Last updated:</strong> 12-06-2026&lt;br&gt;<br>
-<strong>Issues note:</strong> IF YOU FIND ANY ISSUES, PROBLEMS OR ERRORS, REPORT THEM IMMEDIATELY IN &lt;a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues"&gt;THE ISSUES TAB&lt;/a&gt;</p>
-</blockquote>
-<h1>Calls Reference</h1>
-<p>Every call the Agent understands, as it is written in Python. A <code>?</code> after a value means it is optional.</p>
-<h2>└─ How calls are written in each language</h2>
+>[!NOTE]
+>**Mod version while writing page:** v1.0<br>
+>**Last updated:** December 6th 2026
+>**Issues note:** IF YOU FIND ANY ISSUES, PROBLEMS OR ERRORS, REPORT THEM IMMEDIATELY IN <a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues">THE ISSUES TAB</a>
+
+# Calls Reference
+Every call the Agent understands, as it is written in Python. A <code>?</code> after a value means it is optional.
+## └─ How calls are written in each language
 
 Language | Looks like
 -- | --
@@ -20,7 +17,3 @@ C# | Agent.Move(FORWARD, 3);
 C++ | agent.move(FORWARD, 3);
 C | agent_move(FORWARD, 3);
 Rust | agent.move_(FORWARD, 3);
-
-</body></html><!--EndFragment-->
-</body>
-</html>
