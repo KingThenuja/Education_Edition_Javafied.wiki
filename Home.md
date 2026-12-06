@@ -13,4 +13,4 @@ A Fabric mod that brings the features of Minecraft: Education Edition to Java Ed
 - <a href="https://github.com/KingThenuja/Education_Edition_Javafied/wiki/Code-Editor">Code Editor</a>
 - <a href="https://github.com/KingThenuja/Education_Edition_Javafied/wiki/Call-References">Call References</a>
 
-Found a problem or error? Please report it in [[the Issues tab](https://github.com/KingThenuja/Education_Edition_Javafied/issues)](https://github.com/KingThenuja/Education_Edition_Javafied/issues).
+Found a problem or error? Please report it in <a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues">the issues tab</a>.
