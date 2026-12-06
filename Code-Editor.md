@@ -1,69 +1,7 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><blockquote>
-<p>[!NOTE]<br>
-<strong>Mod version while writing page:</strong> v1.0&lt;br&gt;<br>
-<strong>Last updated:</strong> 12-06-2026&lt;br&gt;<br>
-<strong>Issues note:</strong> IF YOU FIND ANY ISSUES, PROBLEMS OR ERRORS, REPORT THEM IMMEDIATELY IN &lt;a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues"&gt;THE ISSUES TAB&lt;/a&gt;</p>
-</blockquote>
-<h1>Start Here</h1>
-<h2>└─ Code Builder</h2>
-<p>The Code Builder tells your Agent what to do using blocks or code. Shift + right-click the Agent to open it.</p>
-<h3>├─ About the Agent</h3>
-<ul>
-<li><code>/agent create</code> makes your Agent or brings it to you. Right-click it to open its inventory.</li>
-<li>The Agent can't be hurt. It collects what it digs into its own inventory, and it needs blocks in there to place them. If it has none, it says so (for example <code>could not place - the Agent carries no stone</code>).</li>
-<li>A program stops with a message in chat when a step fails, such as moving into a wall.</li>
-</ul>
-<h3>├─ The Editor Buttons</h3>
-<ul>
-<li>Run: Send the program to the Agent and start it.&lt;br&gt;
-Stop: Ends everything the Agent is doing.</li>
-<li>Save: Keeps the program with the Agent and in the projects folder, found in <code>[minecraft instance] -&gt; agent -&gt; projects -&gt; [project name] -&gt; [project file name]</code></li>
-<li>Export: Writes a file you can share, found in <code>[minecraft instance] -&gt; agent -&gt; exports -&gt; [project file name]</code></li>
-<li>Import: Loads a file that you or someone shared, found in <code>[minecraft instance] -&gt; agent -&gt; imports -&gt; [imported file name]</code>. Files of every language can be imported (<code>.agentcommand</code>, <code>.py</code>, <code>.js</code>, <code>.lua</code>, <code>.java</code>, <code>.cs</code>, <code>.cpp</code>, <code>.c</code>, <code>.rs</code>).</li>
-<li>Examples: Ready-made programs for you to run. Each one is written in every language.</li>
-<li>Language: A dropdown with the 9 languages: Blocks, Python, JavaScript, Lua, Java, C#, C++, C and Rust.</li>
-<li>Docs: Opens a built-in version of this wiki, with search and examples in the language you choose. Its Wiki button opens this page.</li>
-</ul>
-<h3>├─ Commands</h3>
-
-Command | What it does
--- | --
-/agent create (or /agent tp) | Brings your Agent to you, or makes one.
-/agent stop | Ends everything the Agent is doing.
-/agent run | Runs the program saved in your Agent. Works from anywhere, in any dimension, as long as the Agent's chunk is loaded.
-/agent run <language> <code> | Runs code typed in the chat. The saved program stays as it was.
-
-
-<h1>Fixing problems</h1>
-<h2>├─ The program is refused</h2>
-<ul>
-<li><code>the agent has no action called 'x'</code>: check the spelling. Press Ctrl + Space after the dot to see the calls.</li>
-<li><code>'direction' is not a direction</code>: use <code>FORWARD</code>, <code>BACK</code>, <code>LEFT</code>, <code>RIGHT</code>, <code>UP</code> or <code>DOWN</code> (<code>turn</code> uses <code>LEFT</code> or <code>RIGHT</code>).</li>
-<li><code>missing ';' at the end of this line</code>: Java, C#, C++, C and Rust need a semicolon after each statement.</li>
-<li><code>decimal numbers are not supported</code>: use whole numbers.</li>
-<li><code>the program runs for too long</code>: a loop that never ends. Use <code>forever</code> to repeat for ever.</li>
-</ul>
-<h2>├─ The Agent can't do it</h2>
-<ul>
-<li><code>could not place - the Agent carries no stone</code>: put the block into the Agent's inventory (right-click the Agent).</li>
-<li>Shapes and the Builder need creative mode.</li>
-<li><code>Something went wrong in x</code>: a step failed. The message after it says why.</li>
-</ul>
-<h2>└─ Not supported</h2>
-<ul>
-<li>Printing a block of text to a screen (<code>blocks.print</code>), saving or deleting structures, and the builder's <code>start</code> and <code>save_structure</code>.</li>
-<li>Code can't be turned back into blocks. Classes with their own fields and methods, generics beyond the list types, <code>switch</code>, the <code>? :</code> operator, decimals, Rust <code>match</code> and Lua tables with names are not read in the new languages.</li>
-<li>The Agent only runs in places that are loaded.</li>
-</ul>
-<p>See <a href="https://claude.ai/chat/Calls-Reference">Calls Reference</a> for every call.</p></body></html><!--EndFragment-->
-</body>
-</html>> [!NOTE]
-> **Mod version while writing page:** v1.0<br>
-> **Last updated:** 12-06-2026<br>
-> **Issues note:** IF YOU FIND ANY ISSUES, PROBLEMS OR ERRORS, REPORT THEM IMMEDIATELY IN <a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues">THE ISSUES TAB</a>
->
+>[!NOTE]
+>**Mod version while writing page:** v1.0<br>
+>**Last updated:** December 6th 2026<br>
+>**Issues note:** IF YOU FIND ANY ISSUES, PROBLEMS, OR ERRORS, REPORT THEM IMMEDIATELY IN <a href="https://github.com/KingThenuja/Education_Edition_Javafied/issues">THE ISSUES TAB</a>
 
 # Start Here
 
@@ -72,7 +10,7 @@ The Code Builder tells your Agent what to do using blocks or code. Shift + right
 
 ### ├─ About the Agent
 - `/agent create` makes your Agent or brings it to you. Right-click it to open its inventory.
-- The Agent can't be hurt. It collects what it digs into its own inventory, and it needs blocks in there to place them. If it has none, it says so (for example `could not place - the Agent carries no stone`).
+- The Agent can't be hurt. It collects what it digs into its own inventory, and it needs blocks in there to place them. If it has none, it says so (for example, `could not place - the Agent carries no stone`).
 - A program stops with a message in chat when a step fails, such as moving into a wall.
 
 ### ├─ The Editor Buttons
@@ -120,7 +58,7 @@ Every statement ends with a semicolon. The language is `blocks`, `python`, `java
 You are writing in Blocks. This builds a square with stone on every side.<br>
 <img width="340" height="186" alt="image" src="https://github.com/user-attachments/assets/1df31b3d-946d-4dcb-b7e5-c99173cf7cb2" />
 
-The Agent walks, turns and builds one step at a time. The Agent's messages (and mistakes in your program) appear in the Output.
+The Agent walks, turns, and builds one step at a time. The Agent's messages (and mistakes in your program) appear in the Output.
 
 # Languages
 Every language can do everything the Agent can do. Switch with the language button: when a language is still empty, your blocks are turned into code for you.
@@ -258,7 +196,7 @@ Rust may declare a name again (shadowing), and C# may begin with statements. C p
 - You run the program once to plan what the Agent does. Numbers are whole numbers, and a loop can't run for ever (use `forever` for that).
 - Names of calls work in any style: `agent.teleport_to_player`, `agent.teleportToPlayer` and `Agent.TeleportToPlayer` all mean the same.
 - `import`, `using`, `#include` and printing lines are allowed and ignored. In Java, C#, C and C++, `main()` starts by itself.
-- Division of whole numbers cuts off the rest in Java, C#, C++, C, Rust and Lua (`7 / 2` is `3`).
+- Division of whole numbers truncates the rest in Java, C#, C++, C, Rust and Lua (`7 / 2` is `3`).
 - In every language except Python, a name given a value inside a function changes the outer name of that name.
 
 # Blocks editor
@@ -284,7 +222,7 @@ The More tab has three buttons: **Make a variable**, **Make a list** and **Make 
 
 - A **value** is a number, `"text"`, `$name` for a variable, and sums with `+ - * %` and brackets, like `$size * 2`. Values work in the new blocks and in the counts of `repeat`, `move` and `wait`. A whole `$name` can also be the text of a call such as `player.say($msg)`. Several values are separated by commas.
 - Functions can be called before their block, can call each other and can change variables.
-- Names are lower case letters, digits and underscores, and can't be a word programming languages use (like `list` or `int`).
+- Names are lowercase letters, digits and underscores, and can't be a word programming languages use (like `list` or `int`).
 - A program with these blocks runs as the Python the blocks become, so what runs is exactly what you would read.
 
 **Example: a square with a function**
@@ -312,7 +250,7 @@ for i in range(4):
     side(size)
 ```
 
-As Java:
+In Java:
 ```java
 public class Main {
     static int size = 0;
@@ -366,7 +304,7 @@ A block with a mistake gets a red frame, and the status bar says what is wrong. 
 
 | Message | Meaning |
 |---|---|
-| `Line 2: 'nothing' is not defined` | A variable, list or function that was never made. |
+| `Line 2: 'nothing' is not defined` | A variable, list, or function that was never made. |
 | `Line 2: this block has no 'end'` | A `repeat`, `define`, `for each` or event is never closed. |
 | `Line 2: 'end' without a matching block to close` | An `end` too many. |
 | `Line 1: 'list' can't be used as a name` | The name is a word programming languages use. |
@@ -1155,4 +1093,4 @@ fn main() {
 - Code can't be turned back into blocks. Classes with their own fields and methods, generics beyond the list types, `switch`, the `? :` operator, decimals, Rust `match` and Lua tables with names are not read in the new languages.
 - The Agent only runs in places that are loaded.
 
-See [[Calls Reference](https://claude.ai/chat/Calls-Reference)](Calls-Reference) for every call.
+See <a href="https://github.com/KingThenuja/Education_Edition_Javafied/wiki/Code-Editor">Call References</a> for every call.
